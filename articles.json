@@ -412,7 +412,73 @@
     "body": "",
     "category": "Motorcycles",
     "image": "ktm-125-sx.jpg"
+  },
+  
+  {
+    "date": "2026-12-01",
+    "title": "Samsung Galaxy S26 Ultra",
+    "summary": "",
+    "body": "",
+    "category": "Electronic",
+    "image": "samsung-galaxy-s26-ultra.jpg"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "LG OLED evo G6",
+    "summary": "",
+    "body": "",
+    "category": "Electronic",
+    "image": "lg-oled-evo-g6.jpg"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Apple MacBook Pro 14-inch (M6, OLED touchscreen)",
+    "summary": "",
+    "body": "",
+    "category": "Electronic",
+    "image": "apple-macbook-pro-14-inch-m6-oled.jpg"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "DJI Osmo Pocket 4",
+    "summary": "",
+    "body": "",
+    "category": "Electronic",
+    "image": "dji-osmo-pocket-4.jpg"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Sonos Ace Ultra",
+    "summary": "",
+    "body": "",
+    "category": "Electronic",
+    "image": "sonos-ace-ultra.jpg"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Apple Watch Series 12",
+    "summary": "",
+    "body": "",
+    "category": "Electronic",
+    "image": "apple-watch-series-12.jpg"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Nintendo Switch 2",
+    "summary": "",
+    "body": "",
+    "category": "Electronic",
+    "image": "nintendo-switch-2.jpg"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Apple iPad mini (A20 Pro, OLED)",
+    "summary": "",
+    "body": "",
+    "category": "Electronic",
+    "image": "apple-ipad-mini-a20-pro-oled.jpg"
   }
+
 
 
 
